@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "60990ad9ae26e2bff46f37a6",
+  "owner": "kqqdgcnucp",
+  "repo": "page-13089515912f6d2ae6e556a6",
+  "title": "GCP",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "13089515912f6d2ae6e556a6",
+      "a": "GCP",
+      "b": "机场官网线路发布页",
+      "entity": "GCP",
+      "brand": "GCP",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "86af49c1cea182ecfd101049921d857e213a815b9ba5d4be0c6a4f70eb67e7c3",
+      "content": {
+        "primary_entity": "GCP",
+        "keyword1": "GCP",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档订阅，月付与年付价格透明，流量从每月 100GB 到 1000GB 不等，支持 3 至 20 台设备同时在线。节点池分普通线路与 IPLC 专线，可满足流媒体解锁和游戏加速需求。",
+          "AI_HERO_SUBTITLE": "GCP 加速器订阅与设备适配",
+          "AI_HERO_INTRO": "GCP 加速器提供基础版、旗舰版与团队版三档套餐，分别面向轻量浏览、流媒体与游戏加速、多设备团队协作。订阅后获取配置信息，按客户端文档导入即可使用。",
+          "AI_VISUAL_TITLE": "GCP 加速订阅方案",
+          "AI_HIGHLIGHT_1": "三档套餐适配不同用量",
+          "AI_HIGHLIGHT_2": "年付价格更实惠",
+          "AI_HIGHLIGHT_3": "多设备同时在线",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURES_INTRO": "从设备数量、流量需求和计费周期三个角度快速对比基础版、旗舰版与团队版。",
+          "AI_FEATURE_TITLE_1": "按设备数选套餐",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台，按日常在线设备数量选择即可。",
+          "AI_FEATURE_TITLE_2": "按流量选套餐",
+          "AI_FEATURE_TEXT_2": "每月 100GB 适合轻度浏览，300GB 满足高清流媒体，1000GB 适合团队高频使用。",
+          "AI_FEATURE_TITLE_3": "按周期计费",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，长期使用更划算。",
+          "AI_CLIENTS_TITLE": "客户端适配",
+          "AI_CLIENTS_INTRO": "根据设备系统选择对应客户端，导入订阅配置后即可连接。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版 ¥15/月或 ¥150/年，旗舰版 ¥35/月或 ¥350/年，团队版 ¥85/月或 ¥850/年，按流量和在线设备数选择。",
+          "AI_GUIDE_TITLE": "订阅使用步骤",
+          "AI_GUIDE_INTRO": "选择服务、查看适配要求、依客户端文档配置订阅，三步即可开始使用。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_1": "根据设备数量与流量需求，在基础版、旗舰版、团队版中选定套餐。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认当前设备系统与套餐支持的在线设备数是否匹配。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "获取订阅信息后，按对应客户端文档导入配置并连接节点。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与套餐周期。",
+          "AI_FAQ_QUESTION_1": "订阅信息如何导入客户端？",
+          "AI_FAQ_ANSWER_1": "获取订阅链接或配置信息后，在客户端中添加订阅或手动导入，具体步骤可参考对应客户端的使用文档。",
+          "AI_FAQ_QUESTION_2": "一个账号可以同时几台设备在线？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台，旗舰版支持 5 台，团队版支持 20 台设备同时在线，超出数量可能无法连接。",
+          "AI_FAQ_QUESTION_3": "月付和年付的套餐流量是否相同？",
+          "AI_FAQ_ANSWER_3": "同档位套餐的月付与年付流量和设备数相同，区别在于计费周期不同，年付版本按一整年计费。",
+          "AI_FAQ_QUESTION_4": "旗舰版和团队版主要多了什么？",
+          "AI_FAQ_ANSWER_4": "旗舰版增加 IPLC 专线与流媒体解锁，团队版提供 VIP 高带宽节点和企业定制路由，按场景选择即可。",
+          "AI_FAQ_QUESTION_5": "流量用完了怎么办？",
+          "AI_FAQ_ANSWER_5": "套餐内流量按月计算，用尽后可等待下月重置，或考虑升级到更高流量档位。",
+          "AI_CLOSING_TITLE": "开始使用 GCP 加速器",
+          "AI_CLOSING_TEXT": "按设备与流量需求选定套餐，导入订阅配置，即可连接使用。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "eprlzms.cn",
+    "host": "eprlzms.cn"
+  },
+  "file_hashes": {
+    "index.html": "fc4b573aa6308a07fd2baa2d196fd164fc0b792c697f31a390f25350c0f6c967",
+    "sitemap.xml": "1e7b483df95a3a1c63bf8d287045c8975096e94fc925554806136d21f2d52093",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "29c6143cc6a70e8560233d02775d2c6f63fafea598d17b6c851334e9a0d37c9a",
+    "robots.txt": "9524948952612f28436f02dd13e1c3f10816718d5aefde934aeeaa40ef8be864",
+    "79b56be73825e99f4769c83b50908017.txt": "5eaf941b54f47351711d2f62a3351fda2d2020ddc84cf15483209ced979768e3"
+  },
+  "revision": "da0f52435c44107510c61a0114858a477afd5ce67d7edbcd64fe1f816afd8acd"
+}
